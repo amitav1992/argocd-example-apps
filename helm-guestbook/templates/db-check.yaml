@@ -5,7 +5,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "2"
 spec:
-  bacoffLimit: 2
+  backoffLimit: 2
   template:
     spec:
       restartPolicy: Never
